@@ -1,0 +1,125 @@
+.students-page {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.students-header {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+  color: white;
+  padding: var(--spacing-2xl) 0;
+  text-align: center;
+}
+
+.students-header h1 {
+  color: white;
+  margin-bottom: var(--spacing-sm);
+}
+
+.page-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.students-content {
+  padding: var(--spacing-2xl) 0;
+}
+
+.info-section {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.info-section h2 {
+  color: var(--primary-blue);
+  margin-bottom: var(--spacing-lg);
+  font-size: 2rem;
+}
+
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+}
+
+.program-card {
+  text-align: center;
+  padding: var(--spacing-xl);
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  border-top: 4px solid var(--primary-blue);
+  transition: all var(--transition-normal);
+}
+
+.program-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.program-icon {
+  width: 60px;
+  height: 60px;
+  color: var(--primary-blue);
+  margin: 0 auto var(--spacing-md);
+}
+
+.program-card h3 {
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-sm);
+  font-size: 1.5rem;
+}
+
+.program-card p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+}
+
+.benefits-list li {
+  padding: var(--spacing-sm) 0;
+  padding-left: var(--spacing-lg);
+  position: relative;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.benefits-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--primary-blue);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.highlight-box {
+  padding: var(--spacing-lg);
+  background: var(--lightest-blue);
+  border-left: 4px solid var(--primary-blue);
+  border-radius: 8px;
+}
+
+.highlight-box p {
+  color: var(--text-primary);
+  line-height: 1.8;
+  margin: 0;
+}
+
+.highlight-box strong {
+  color: var(--primary-blue);
+}
+
+@media (max-width: 768px) {
+  .programs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

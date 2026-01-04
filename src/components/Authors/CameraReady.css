@@ -1,0 +1,132 @@
+.camera-ready-page {
+  max-width: 100%;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+.page-icon {
+  width: 40px;
+  height: 40px;
+  color: var(--primary-blue);
+}
+
+.page-header h2 {
+  color: var(--primary-blue);
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.content-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.lead {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.info-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.info-section h3 {
+  color: var(--primary-blue);
+  margin-bottom: var(--spacing-md);
+  font-size: 1.75rem;
+}
+
+.requirements-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.requirement-card {
+  display: flex;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  border-left: 4px solid var(--primary-blue);
+  align-items: flex-start;
+}
+
+.req-icon {
+  width: 40px;
+  height: 40px;
+  color: var(--primary-blue);
+  flex-shrink: 0;
+}
+
+.requirement-card h4 {
+  color: var(--primary-blue);
+  margin-bottom: var(--spacing-xs);
+  font-size: 1.1rem;
+}
+
+.requirement-card p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin-top: var(--spacing-md);
+}
+
+.checklist li {
+  padding: var(--spacing-sm) 0;
+  padding-left: var(--spacing-lg);
+  position: relative;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.checklist li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--primary-blue);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.deadline-box {
+  padding: var(--spacing-lg);
+  background: var(--lightest-blue);
+  border-left: 4px solid var(--primary-blue);
+  border-radius: 8px;
+  margin-top: var(--spacing-md);
+}
+
+.deadline-box p {
+  margin: var(--spacing-xs) 0;
+  color: var(--text-primary);
+  line-height: 1.8;
+}
+
+.deadline-box strong {
+  color: var(--primary-blue);
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .requirement-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .req-icon {
+    margin: 0 auto;
+  }
+}
+

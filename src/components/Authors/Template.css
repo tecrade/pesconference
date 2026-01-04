@@ -1,0 +1,213 @@
+.template-page {
+  max-width: 100%;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+.page-icon {
+  width: 40px;
+  height: 40px;
+  color: var(--primary-blue);
+}
+
+.page-header h2 {
+  color: var(--primary-blue);
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.content-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.lead {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.template-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.template-card {
+  text-align: center;
+  padding: var(--spacing-2xl);
+  background: linear-gradient(135deg, var(--lightest-blue) 0%, var(--light-blue) 100%);
+  border-radius: 16px;
+  border: 2px solid var(--primary-blue);
+}
+
+.template-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-blue);
+  color: white;
+  border-radius: 50%;
+}
+
+.template-card h3 {
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-md);
+  font-size: 1.75rem;
+}
+
+.template-card p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: var(--spacing-lg);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-xl);
+  background: var(--primary-blue);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all var(--transition-normal);
+  box-shadow: 0 4px 15px rgba(0, 169, 255, 0.3);
+}
+
+.download-btn:hover {
+  background: var(--secondary-blue);
+  box-shadow: 0 6px 20px rgba(0, 169, 255, 0.4);
+}
+
+.download-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.info-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.info-section h3 {
+  color: var(--primary-blue);
+  margin-bottom: var(--spacing-md);
+  font-size: 1.75rem;
+}
+
+.info-section p {
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-md);
+}
+
+.guidelines-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-md);
+}
+
+.guideline-item {
+  padding: var(--spacing-lg);
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  border-left: 4px solid var(--primary-blue);
+}
+
+.guideline-item h4 {
+  color: var(--primary-blue);
+  margin-bottom: var(--spacing-md);
+  font-size: 1.25rem;
+}
+
+.guideline-item ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.guideline-item li {
+  padding: var(--spacing-xs) 0;
+  padding-left: var(--spacing-lg);
+  position: relative;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.guideline-item li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--primary-blue);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.link-btn {
+  display: inline-block;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background: white;
+  color: var(--primary-blue);
+  text-decoration: none;
+  border: 2px solid var(--primary-blue);
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all var(--transition-normal);
+}
+
+.link-btn:hover {
+  background: var(--primary-blue);
+  color: white;
+}
+
+.notes-box {
+  padding: var(--spacing-lg);
+  background: var(--lightest-blue);
+  border-left: 4px solid var(--primary-blue);
+  border-radius: 8px;
+  margin-top: var(--spacing-md);
+}
+
+.notes-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.notes-box li {
+  padding: var(--spacing-sm) 0;
+  padding-left: var(--spacing-lg);
+  position: relative;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.notes-box li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--primary-blue);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .guidelines-list {
+    grid-template-columns: 1fr;
+  }
+
+  .template-card {
+    padding: var(--spacing-lg);
+  }
+}
+

@@ -1,0 +1,74 @@
+.venue-page {
+  max-width: 100%;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+.page-icon {
+  width: 40px;
+  height: 40px;
+  color: var(--primary-blue);
+}
+
+.page-header h2 {
+  color: var(--primary-blue);
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.venue-card {
+  padding: var(--spacing-xl);
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  border-left: 4px solid var(--primary-blue);
+}
+
+.venue-card h3 {
+  color: var(--primary-blue);
+  margin-bottom: var(--spacing-lg);
+  font-size: 1.75rem;
+}
+
+.venue-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.info-item {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: flex-start;
+}
+
+.info-icon {
+  width: 24px;
+  height: 24px;
+  color: var(--primary-blue);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.info-item strong {
+  color: var(--text-primary);
+  display: block;
+  margin-bottom: var(--spacing-xs);
+}
+
+.info-item p {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.venue-description {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin: 0;
+}
+

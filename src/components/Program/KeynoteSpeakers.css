@@ -1,0 +1,123 @@
+.keynote-speakers-page {
+  max-width: 100%;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+.page-icon {
+  width: 40px;
+  height: 40px;
+  color: var(--primary-blue);
+}
+
+.page-header h2 {
+  color: var(--primary-blue);
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.content-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.lead {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.speakers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-xl);
+}
+
+.speaker-card {
+  text-align: center;
+  padding: var(--spacing-xl);
+  background: var(--bg-secondary);
+  border-radius: 16px;
+  border-top: 4px solid var(--primary-blue);
+  transition: all var(--transition-normal);
+  box-shadow: var(--shadow-sm);
+}
+
+.speaker-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.speaker-avatar {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto var(--spacing-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-blue);
+  color: white;
+  border-radius: 50%;
+}
+
+.speaker-avatar svg {
+  width: 60px;
+  height: 60px;
+}
+
+.speaker-card h3 {
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-xs);
+  font-size: 1.5rem;
+}
+
+.speaker-affiliation {
+  color: var(--primary-blue);
+  font-weight: 600;
+  margin-bottom: var(--spacing-xs);
+}
+
+.speaker-country {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.speaker-bio {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  text-align: left;
+  margin: 0;
+}
+
+.info-section {
+  margin-top: var(--spacing-xl);
+}
+
+.highlight-box {
+  padding: var(--spacing-lg);
+  background: var(--lightest-blue);
+  border-left: 4px solid var(--primary-blue);
+  border-radius: 8px;
+}
+
+.highlight-box p {
+  color: var(--text-primary);
+  line-height: 1.8;
+  margin: 0;
+}
+
+.highlight-box strong {
+  color: var(--primary-blue);
+}
+
+@media (max-width: 768px) {
+  .speakers-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

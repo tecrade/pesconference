@@ -1,0 +1,239 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-normal);
+}
+
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: var(--shadow-md);
+}
+
+.nav-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--spacing-sm) var(--spacing-md);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--primary-blue);
+  text-decoration: none;
+}
+
+.logo-text {
+  font-family: var(--font-heading);
+}
+
+.logo-subtitle {
+  font-size: 0.9rem;
+  color: var(--secondary-blue);
+  font-weight: 500;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+  position: relative;
+}
+
+.nav-link:hover {
+  color: var(--primary-blue);
+}
+
+.nav-link.active {
+  color: var(--primary-blue);
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: var(--spacing-sm);
+  right: var(--spacing-sm);
+  height: 2px;
+  background: var(--primary-blue);
+}
+
+.dropdown-trigger {
+  cursor: pointer;
+}
+
+.dropdown-icon {
+  width: 16px;
+  height: 16px;
+  transition: transform var(--transition-fast);
+}
+
+.dropdown-icon.open {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: var(--spacing-xs);
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow-lg);
+  list-style: none;
+  min-width: 250px;
+  padding: var(--spacing-xs) 0;
+  overflow: hidden;
+}
+
+.dropdown-menu li {
+  margin: 0;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: var(--spacing-sm) var(--spacing-md);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.dropdown-menu a:hover {
+  background: var(--lightest-blue);
+  color: var(--primary-blue);
+  padding-left: calc(var(--spacing-md) + 4px);
+}
+
+.dropdown-menu a.active {
+  background: var(--lightest-blue);
+  color: var(--primary-blue);
+  font-weight: 600;
+}
+
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: var(--spacing-xs);
+}
+
+.mobile-menu {
+  display: none;
+  background: white;
+  border-top: 1px solid var(--lightest-blue);
+  padding: var(--spacing-sm) 0;
+}
+
+.mobile-menu-item {
+  border-bottom: 1px solid var(--lightest-blue);
+}
+
+.mobile-menu-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  color: var(--text-primary);
+  font-weight: 500;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.mobile-menu-link:hover {
+  background: var(--lightest-blue);
+}
+
+.mobile-menu-link.active {
+  color: var(--primary-blue);
+  background: var(--lightest-blue);
+}
+
+.mobile-dropdown {
+  list-style: none;
+  background: var(--bg-secondary);
+  overflow: hidden;
+}
+
+.mobile-dropdown li a {
+  display: block;
+  padding: var(--spacing-sm) calc(var(--spacing-md) + var(--spacing-md));
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.mobile-dropdown li a:hover {
+  background: var(--lightest-blue);
+  color: var(--primary-blue);
+  padding-left: calc(var(--spacing-md) + var(--spacing-md) + 4px);
+}
+
+.mobile-dropdown li a.active {
+  color: var(--primary-blue);
+  font-weight: 600;
+  background: var(--lightest-blue);
+}
+
+@media (max-width: 1024px) {
+  .nav-menu {
+    gap: var(--spacing-sm);
+  }
+  
+  .nav-link {
+    font-size: 0.85rem;
+    padding: var(--spacing-xs);
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+  }
+  
+  .mobile-menu-btn {
+    display: block;
+  }
+  
+  .mobile-menu {
+    display: block;
+  }
+  
+  .nav-container {
+    padding: var(--spacing-sm);
+  }
+}
+
